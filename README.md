@@ -16,8 +16,8 @@
 Me chamo **Luigi Santos** e curso Ciência da Computação na **Unijorge**. Gosto de programar, resolver desafios de código e criar projetos para aprender e me divertir, principalmente em **Python** e **C**. 🦉
  
 <table align="center">
-  <tr>
-    <td align="center" valign="middle">
+<tr>
+<td align="center" valign="middle">
  
 [![LinkedIn](https://img.shields.io/badge/-LINKEDIN-1b2a1b?style=for-the-badge&logo=linkedin&logoColor=a8d672)](https://www.linkedin.com/in/luigi14385)
 [![GitHub](https://img.shields.io/badge/-GITHUB-1b2a1b?style=for-the-badge&logo=github&logoColor=a8d672)](https://github.com/MrLui14)
@@ -29,11 +29,11 @@ Me chamo **Luigi Santos** e curso Ciência da Computação na **Unijorge**. Gost
  
 <img src="https://komarev.com/ghpvc/?username=MrLui14&label=VISITAS&color=4e8f3a&style=for-the-badge&labelColor=1b2a1b" alt="Visitas" />
  
-    </td>
-    <td align="center" valign="middle">
-      <img src="./assets/imagem.png" alt="Rowlet" width="250" />
-    </td>
-  </tr>
+</td>
+<td align="center" valign="middle">
+<img src="./rowlet.png" alt="Rowlet" width="250" />
+</td>
+</tr>
 </table>
  
 <div align="center">
@@ -42,7 +42,7 @@ Me chamo **Luigi Santos** e curso Ciência da Computação na **Unijorge**. Gost
 </div>
  
 <div align="center">
-  <img src="./assets/rowlet.gif" alt="Rowlet animado" width="150" />
+  <img src="./mini-impact-miniimpact.gif" alt="Rowlet animado" width="150" />
   <br>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1b2a1b,45:4e8f3a,100:a8d672&height=80&section=footer" alt="Footer" />
 </div>
