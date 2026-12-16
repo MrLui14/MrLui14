@@ -13,7 +13,7 @@
   <br>
   <br>
   <a href="https://www.linkedin.com/in/luigi14385"><img src="https://img.shields.io/badge/-LINKEDIN-1b2a1b?style=for-the-badge&logo=linkedin&logoColor=a8d672" alt="LinkedIn" /></a>
-  <a href="mailto:SEU_EMAIL@gmail.com"><img src="https://img.shields.io/badge/-EMAIL-1b2a1b?style=for-the-badge&logo=gmail&logoColor=a8d672" alt="Email" /></a>
+  <a href="mailto:luigi14385@gmail.com"><img src="https://img.shields.io/badge/-EMAIL-1b2a1b?style=for-the-badge&logo=gmail&logoColor=a8d672" alt="Email" /></a>
 </div>
  
 <br>
